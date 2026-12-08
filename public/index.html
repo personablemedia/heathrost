@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heath Rost · Speaker, Marketer, Software Builder</title>
+<meta name="description" content="Heath Rost is a keynote speaker, marketer and software builder who helps professional-services firms get clients consistently. Watch him speak and book him for your event.">
+<link rel="canonical" href="https://heathrost.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://heathrost.com/">
+<meta property="og:title" content="Heath Rost · Speaker, Marketer, Software Builder">
+<meta property="og:description" content="Keynotes, workshops and podcasts on marketing that actually brings in clients.">
+<meta property="og:image" content="https://heathrost.com/img/heath-stage-jill.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Heath Rost","url":"https://heathrost.com/","jobTitle":"Founder","worksFor":{"@type":"Organization","name":"Estate Planning Lead Pros","url":"https://estateplanningleadpros.com/"},"image":"https://heathrost.com/img/heath-standing.webp"}</script>
+<style>
+@font-face{font-family:Inter;src:url("fonts/inter-latin.woff2") format("woff2");font-weight:100 900}
+:root{--ink:#0b1622;--gold:#e2a84f;--gold2:#c98a2e;--mut:#5f6b7a;--line:#e6e9ee;--bg:#fff;--soft:#f6f4ef}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.btn{display:inline-block;font-weight:700;font-size:15px;padding:14px 24px;border-radius:999px;transition:.2s}
+.btn-gold{background:var(--gold);color:var(--ink)}.btn-gold:hover{background:#f0b95e}
+.btn-line{border:1.5px solid rgba(255,255,255,.4);color:#fff}.btn-line:hover{border-color:#fff}
+.btn-dark{background:var(--ink);color:#fff}
+.k{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2)}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.025em;font-weight:800;margin:10px 0 14px}
+section{padding:96px 0}
+
+/* nav */
+nav{position:absolute;top:0;left:0;right:0;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em;color:#fff}.logo span{color:var(--gold)}
+nav ul{display:flex;gap:30px;list-style:none;align-items:center;font-size:15px;font-weight:600;color:#cfd8e2}
+nav ul a:hover{color:#fff}
+nav .btn{padding:10px 18px;font-size:14px}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;padding:150px 0 90px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-200px;top:-200px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(226,168,79,.18),transparent 65%)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;position:relative}
+.hero h1{font-size:clamp(40px,5.6vw,68px);line-height:1.02;letter-spacing:-.035em;font-weight:800;margin:16px 0 20px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lede{font-size:19px;color:#c3cfdb;max-width:520px}
+.hero .ctas{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.hero figure{border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.hero figcaption{font-size:13px;color:#8597aa;margin-top:12px}
+
+/* proof strip */
+.strip{background:#08111a;color:#8597aa;padding:26px 0}
+.strip .wrap{display:flex;gap:42px;justify-content:center;flex-wrap:wrap;font-weight:600;font-size:15px}
+.strip b{color:#fff}
+
+/* reel */
+.reel .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.reel p{color:var(--mut);font-size:17px}
+.video{position:relative;border-radius:16px;overflow:hidden;display:block;box-shadow:0 20px 50px rgba(11,22,34,.18)}
+.video::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(11,22,34,.65))}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:86px;height:86px;border-radius:50%;background:var(--gold);z-index:2;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.play::before{content:"";border-left:24px solid var(--ink);border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px}
+.video .cap{position:absolute;left:22px;bottom:18px;z-index:2;color:#fff;font-weight:700}
+.video .cap small{display:block;font-weight:500;color:#cfd8e2;font-size:13px}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.more .video .play{width:54px;height:54px}.more .video .play::before{border-left-width:16px;border-top-width:10px;border-bottom-width:10px;margin-left:4px}
+.more .video .cap{font-size:14px;left:14px;bottom:10px}
+
+/* gallery: natural aspect, never cropped */
+.gallery{background:var(--soft)}
+.gallery .head{text-align:center;max-width:640px;margin:0 auto 44px}
+.gallery .head p{color:var(--mut);font-size:17px}
+.masonry{columns:3;column-gap:16px}
+.masonry img{width:100%;border-radius:12px;margin-bottom:16px;break-inside:avoid}
+
+/* topics */
+.topics .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.topic{border:1px solid var(--line);border-radius:16px;padding:30px}
+.topic i{font-style:normal;font-weight:800;color:var(--gold2);font-size:14px}
+.topic h3{font-size:21px;letter-spacing:-.015em;margin:10px 0 8px}
+.topic p{color:var(--mut);font-size:15.5px}
+
+/* about */
+.about{background:var(--ink);color:#fff}
+.about .wrap{display:grid;grid-template-columns:.75fr 1.25fr;gap:64px;align-items:center}
+.about img{border-radius:16px}
+.about p{color:#c3cfdb;font-size:17px;margin-bottom:14px}
+.about .built{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 30px}
+.about .built span{border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 14px;font-size:14px;color:#e6ecf2}
+
+/* cta */
+.cta{text-align:center}
+.cta p{color:var(--mut);font-size:18px;max-width:560px;margin:0 auto 30px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media (max-width:860px){
+  nav ul li:not(:last-child){display:none}
+  .hero{padding:120px 0 64px}
+  .hero .wrap,.reel .wrap,.about .wrap{grid-template-columns:1fr;gap:36px}
+  .masonry{columns:2}
+  .topics .grid{grid-template-columns:1fr}
+  section{padding:68px 0}
+  .wrap{padding:0 16px}
+}
+</style></head><body>
+
+<nav><div class="wrap"><a class="logo" href="#">Heath <span>Rost</span></a>
+<ul><li><a href="#speaking">Speaking</a></li><li><a href="#watch">Watch</a></li><li><a href="#about">About</a></li><li><a class="btn btn-gold" href="#book">Book Heath</a></li></ul></div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <span class="k">Keynote speaker · Marketer · Software builder</span>
+    <h1>Marketing that <em>actually brings in clients.</em></h1>
+    <p class="lede">I help professional-services firms turn their websites, Google profiles and follow-up into a steady flow of clients, and I build the software that makes it run.</p>
+    <div class="ctas"><a class="btn btn-gold" href="#book">Book Heath to speak</a><a class="btn btn-line" href="#watch">▶ Watch him speak</a></div>
+  </div>
+  <figure><img src="img/heath-stage-jill.webp" alt="Heath Rost on stage presenting a client case study" fetchpriority="high"><figcaption>On stage, walking through a client's growth story.</figcaption></figure>
+</div></header>
+
+<div class="strip"><div class="wrap"><span><b>Founder</b>, Estate Planning Lead Pros</span><span><b>Host</b>, the EPLP podcast</span><span><b>Author</b>, Websites for People</span><span><b>Builder</b> of lead and follow-up software</span></div></div>
+
+<section class="reel" id="watch"><div class="wrap">
+  <div><span class="k">Watch</span><h2>See Heath in the room.</h2>
+  <p>Practical, story-driven talks with real numbers from real firms. No theory decks. Your audience leaves with things they can do on Monday.</p>
+  <p style="margin-top:22px"><a class="btn btn-dark" href="#book">Check availability</a></p></div>
+  <div>
+    <a class="video" href="https://www.youtube.com/watch?v=GWa-CfFCe_4" target="_blank" rel="noopener"><img src="img/heath-speaking-room.webp" alt="Heath Rost speaking to a full conference room"><span class="play"></span><span class="cap">Why we chose to work with estate planning attorneys<small>Live talk · YouTube</small></span></a>
+    <div class="more">
+      <a class="video" href="https://www.youtube.com/watch?v=DukCwY4NEks" target="_blank" rel="noopener"><img src="img/heath-seminar-presenting.webp" alt="Heath presenting at a seminar"><span class="play"></span><span class="cap">Why I chose this niche</span></a>
+      <a class="video" href="https://www.youtube.com/watch?v=IVVcUG7I89o" target="_blank" rel="noopener"><img src="img/heath-podcast-mic.webp" alt="Heath recording a podcast"><span class="play"></span><span class="cap">Is your website converting?</span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="gallery" id="speaking"><div class="wrap">
+  <div class="head"><span class="k">On stage</span><h2>Rooms, stages and studios.</h2><p>Conferences, workshops, firm retreats and podcasts.</p></div>
+  <div class="masonry">
+    <img src="img/heath-speaking-seminar.webp" alt="Heath presenting to a seminar audience" loading="lazy">
+    <img src="img/heath-hyatt-podium.webp" alt="Heath at the podium at the Hyatt Regency" loading="lazy">
+    <img src="img/heath-room-bw.webp" alt="Heath speaking to a packed room" loading="lazy">
+    <img src="img/heath-event-crowd.webp" alt="Heath with attendees after an event" loading="lazy">
+    <img src="img/heath-podcast-guest.webp" alt="Heath as a podcast guest in a studio" loading="lazy">
+    <img src="img/heath-workshop-wide.webp" alt="Heath leading a workshop" loading="lazy">
+  </div>
+</div></section>
+
+<section class="topics"><div class="wrap">
+  <span class="k">Talks</span><h2>Popular topics.</h2>
+  <div class="grid">
+    <div class="topic"><i>01</i><h3>Be the firm Google recommends</h3><p>How local search, reviews and your Google profile decide who gets the call, and the fixes that move the needle first.</p></div>
+    <div class="topic"><i>02</i><h3>Websites that convert visitors into clients</h3><p>What makes a stranger trust you enough to book: messaging, proof, video and a clear next step.</p></div>
+    <div class="topic"><i>03</i><h3>Follow-up that runs itself</h3><p>Most leads are lost after the first contact. The systems and software that fix it without hiring.</p></div>
+  </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+  <img src="img/heath-standing.webp" alt="Heath Rost" loading="lazy">
+  <div><span class="k">About</span><h2>Marketer first. Builder second.</h2>
+  <p>Heath Rost founded Estate Planning Lead Pros to help law firms get clients consistently. When the off-the-shelf tools weren't good enough, he built his own: lead tracking, follow-up sequences and reporting his clients use every day.</p>
+  <p>He speaks to firm owners and industry groups about marketing that pays for itself.</p>
+  <div class="built"><span>Lead tracking dashboard</span><span>Automated follow-up</span><span>Visitor identification</span><span>Google profile audits</span></div>
+  <a class="btn btn-gold" href="#book">Book Heath</a></div>
+</div></section>
+
+<section class="cta" id="book"><div class="wrap">
+  <span class="k">Book Heath</span><h2>Bring Heath to your event.</h2>
+  <p>Keynotes, breakout sessions, workshops and podcasts. Tell us about your audience and date.</p>
+  <a class="btn btn-dark" href="mailto:heath@estateplanningleadpros.com">Check availability</a>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Heath Rost</span><span>720-310-1333 · heath@estateplanningleadpros.com</span></div></footer>
+</body></html>
