@@ -57,11 +57,11 @@ nav .btn{padding:10px 18px;font-size:14px}
 .video::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(11,22,34,.65))}
 .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:86px;height:86px;border-radius:50%;background:var(--gold);z-index:2;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .play::before{content:"";border-left:24px solid var(--ink);border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px}
-.video .cap{position:absolute;left:22px;bottom:18px;z-index:2;color:#fff;font-weight:700}
+.video .cap{position:absolute;left:22px;right:22px;bottom:18px;z-index:2;color:#fff;font-weight:700}
 .video .cap small{display:block;font-weight:500;color:#cfd8e2;font-size:13px}
 .more{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
 .more .video .play{width:54px;height:54px}.more .video .play::before{border-left-width:16px;border-top-width:10px;border-bottom-width:10px;margin-left:4px}
-.more .video .cap{font-size:14px;left:14px;bottom:10px}
+.more .video .cap{font-size:14px;left:14px;right:14px;bottom:10px}
 
 /* gallery: natural aspect, never cropped */
 .gallery{background:var(--soft)}
@@ -99,6 +99,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   .topics .grid{grid-template-columns:1fr}
   section{padding:68px 0}
   .wrap{padding:0 16px}
+  .video .play{top:16px;left:16px;transform:none;width:56px;height:56px}
+  .video .play::before{border-left-width:16px;border-top-width:10px;border-bottom-width:10px;margin-left:4px}
+  .more .video .play{top:10px;left:10px;width:40px;height:40px}
+  .more .video .play::before{border-left-width:12px;border-top-width:8px;border-bottom-width:8px;margin-left:3px}
+  .video .cap{font-size:16px;line-height:1.25}
+  .more .video .cap{font-size:13px}
 }
 </style></head><body>
 
